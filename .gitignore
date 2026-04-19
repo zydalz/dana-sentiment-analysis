@@ -1,0 +1,5 @@
+__pycache__/
+.ipynb_checkpoints/
+*.csv
+!review_dana_labeled_indobert.csv
+!review_dana_labeled_inset.csv
